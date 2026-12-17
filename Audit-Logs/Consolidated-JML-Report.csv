@@ -1,0 +1,4 @@
+"Lifecycle","EvidenceCapturedAt","OriginalEventTime","Employee","Username","DepartmentChange","JobTitleChange","AccountEnabled","GroupChange","Action","PerformedBy"
+"Joiner","2026-12-10 07:01:14","Not captured","Nabeel Ahmed","nabeel.ahmed","New: IT","New: IT Support Officer","True","Domain Users; GG-IT-Department","Joiner - Account Created","Administrator"
+"Mover","2026-12-10 07:03:17","Not captured","Usman Ali","usman.ali","IT to HR","IT Support Officer to HR Officer","True at mover verification","GG-IT-Department removed; GG-HR-Department added","Mover - Department Transfer","Administrator"
+"Leaver","2026-12-10 06:58:34","Not separately captured","Usman Ali","usman.ali","Current: HR","Current: HR Officer","False","All additional groups removed; Domain Users retained","Leaver - Account Disabled","Administrator"

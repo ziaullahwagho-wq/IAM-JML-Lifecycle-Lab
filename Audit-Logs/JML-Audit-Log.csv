@@ -1,0 +1,2 @@
+"Timestamp","Employee","Username","Department","JobTitle","AccountEnabled","AccountLocation","Action","PerformedBy"
+"2026-12-10 06:58:34","Usman Ali","usman.ali","HR","HR Officer","False","CN=Usman Ali,OU=Disabled Users,OU=IAM-Lab,DC=corp,DC=local","Leaver - Account Disabled","Administrator"

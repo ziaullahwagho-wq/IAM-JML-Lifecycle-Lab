@@ -1,0 +1,2 @@
+"EvidenceCapturedAt","OriginalEventTime","Employee","Username","PreviousDepartment","NewDepartment","PreviousJobTitle","NewJobTitle","PreviousGroup","NewGroup","AccountEnabled","Action","PerformedBy","EvidenceSource"
+"2026-12-10 07:03:17","Not captured","Usman Ali","usman.ali","IT","HR","IT Support Officer","HR Officer","GG-IT-Department","GG-HR-Department","True at mover verification","Mover - Department Transfer","Administrator","Previously verified PowerShell output"
